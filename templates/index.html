@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breast Cancer Prediction</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🩺 Breast Cancer Prediction</h1>
+    <p class="subtitle">
+        Enter the values below to predict whether the tumor is
+        <strong>Benign</strong> or <strong>Malignant</strong>.
+    </p>
+
+    <form method="POST">
+
+        {% for feature in features %}
+
+        <div class="input-group">
+            <label>{{ feature.replace("_", " ").title() }}</label>
+
+            <input
+                type="number"
+                name="{{ feature }}"
+                step="any"
+                required
+            >
+        </div>
+
+        {% endfor %}
+
+        <button type="submit">
+            Predict
+        </button>
+
+    </form>
+
+    {% if prediction %}
+
+    <div class="result">
+
+        <h2>Prediction Result</h2>
+
+        {% if prediction == "Benign" %}
+            <h3 class="benign">✅ {{ prediction }}</h3>
+        {% else %}
+            <h3 class="malignant">⚠️ {{ prediction }}</h3>
+        {% endif %}
+
+    </div>
+
+    {% endif %}
+
+</div>
+
+</body>
+</html>
