@@ -36,6 +36,13 @@ Breast-Cancer-Prediction/
 ├── static/
 └── .gitignore
 ```
+## Screen Shoot
+
+<img width="861" height="431" alt="image" src="https://github.com/user-attachments/assets/b30dc913-af05-48b4-b491-8f2780aeb53b" />
+
+
+
+<img width="863" height="428" alt="image" src="https://github.com/user-attachments/assets/bb628d42-c0fd-4a40-92fb-bd7cff28aa7a" />
 
 ## 🚀 How to Run
 
